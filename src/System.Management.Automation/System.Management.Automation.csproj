@@ -36,7 +36,7 @@
     <PackageReference Include="System.Configuration.ConfigurationManager" Version="11.0.0-preview.6.26359.118" />
     <PackageReference Include="System.DirectoryServices" Version="11.0.0-preview.6.26359.118" />
     <PackageReference Include="System.Management" Version="11.0.0-preview.6.26359.118" />
-    <PackageReference Include="System.Security.Cryptography.Pkcs" Version="11.0.0-preview.6.26359.118" />
+    <PackageReference Include="System.Security.Cryptography.Pkcs" Version="11.0.0-rc.2.26504.105" />
     <PackageReference Include="System.Security.Permissions" Version="11.0.0-preview.6.26359.118" />
     <!-- the following package(s) are from the powershell org -->
     <PackageReference Include="Microsoft.Management.Infrastructure" Version="3.0.0" />
